@@ -14,3 +14,7 @@
 - [ControlNet ｜同一句“穿红衣的人”，怎样让手举到指定位置？](10_ControlNet/README.md)
 - [FlowEdit ｜手里只有一张虎照，怎样把它改成猫？](11_FlowEdit/README.md)
 - [Stable Flow ｜让手里多一颗牛油果，哪些层应保留原图线索？](12_StableFlow/README.md)
+
+## 专题补充
+
+[Attention 的计算与训练](01_Attention/补充讲义.md) · [DDPM 前向加噪](02_DDPM/补充讲义.md)
